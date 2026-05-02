@@ -4,6 +4,6 @@ public class App
 {
     public static void main(String[] args) 
     {
-        System.out.println("Hibernate Maven Project - CustomerAccount Example");
+        System.out.println("Hibernate Maven Project - Movie Creation and Updation");
     }
 }
